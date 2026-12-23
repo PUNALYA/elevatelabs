@@ -179,28 +179,15 @@ Decision-Trees-and-Random-Forests/
 ├── requirements.txt
 └── README.md
 ```
+## Installation
 
-## Installation and Execution
-
-### 1. Clone the Repository
-
-```bash
-git clone <your-repository-url>
-```
-
-### 2. Navigate to the Project Folder
-
-```bash
-cd Decision-Trees-and-Random-Forests
-```
-
-### 3. Install Dependencies
+### 1. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Install Graphviz
+### 2. Install Graphviz
 
 Download and install Graphviz from its official website:
 
@@ -212,11 +199,11 @@ Verify the installation:
 dot -V
 ```
 
-### 5. Add the Datasets
+### 3. Add the Datasets
 
 Place the downloaded `heart.csv` and the previously used `Housing.csv` files inside the `dataset` folder.
 
-### 6. Run the Python Script
+### 4. Run the Python Script
 
 ```bash
 python decision_trees_random_forests.py
